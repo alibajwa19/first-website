@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ali Hassan — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="nav-logo" href="index.html">My Portfolio</a>
+      <div class="nav-links">
+        <a href="education.html">Education</a>
+        <a href="experience.html">Experience &amp; Projects</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Ali Hassan</h1>
+      <!-- Make image clickable to LinkedIn (replace URL with your real LinkedIn) -->
+      <a href="https://www.linkedin.com/in/your-linkedin" target="_blank" rel="noopener">
+        <img class="profile-img" src="image.jpg" alt="Ali Hassan - profile photo" />
+      </a>
+
+      <p class="intro">
+        Hi I’m Ali Hassan, a Computer Science student at FAST CFD Campus.I live in Sargodha.I'm learning web development,
+        C++ basics, and preparing for my first semester. 
+      </p>
+
+      <div class="social">
+        <a class="btn" href="https://www.linkedin.com/in/your-linkedin" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://www.instagram.com/your-instagram" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </section>
+
+    <section class="about-cards">
+      <div class="card">
+        <h2>Quick Info</h2>
+        <ul>
+          <li><strong>Student:</strong> FAST Chiniot-Faisalabad (CFD)</li>
+          <li><strong>Skills:</strong> HTML, CSS, C++ (learning)</li>
+          <li><strong>Looking for:</strong> Small freelance tasks & practice projects</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:f250513@cfd.nu.edu.pk">f250513@cfd.nu.edu.pk</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Ali Hassan — Portfolio</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
